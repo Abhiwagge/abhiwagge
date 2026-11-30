@@ -34,29 +34,32 @@
 
 ---
 
-## 💡 Skills Deep Dive
+## 🏅 Skills Badges
 
-### 🗄️ SQL / MySQL
-```sql
--- From writing basic queries to advanced database design
-SELECT student_name, assignment_score
-FROM students
-WHERE (COURSE = 'Power BI' OR COURSE = 'Data Science')
-  AND attendance_percentage > 80;
-```
-- ✅ SELECT, WHERE, AND/OR/NOT, LIKE (`%`, `_`), BETWEEN, IN
-- ✅ Aggregate functions: COUNT, SUM, AVG, MIN, MAX
-- ✅ String functions: UPPER, LOWER, LENGTH, CONCAT, SUBSTRING, TRIM, REPLACE
-- ✅ Stored Procedures (CREATE PROCEDURE, CALL)
-- ✅ Indexes (BTREE), Views, Functions
-- ✅ EER Diagrams & Data Modeling
-- ✅ Multiple schemas: `sql_training`, `food_delivery_dc`, `movies_db`, `flights`
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=Databricks&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
+
+</div>
 
 ---
 
-### 🐍 Python (Jupyter Notebook)
+## 🚀 Projects
+
+---
+
+### 🐍 1. Password Strength Checker — Python
+
+> **Tools:** Python 3 · Jupyter Notebook
+
+Rule-based password validator checking minimum length, uppercase, lowercase, digit, and special character requirements using loops and conditionals.
+
 ```python
-# Password Strength Checker
 if len(password) >= 8:
     for i in password:
         if i in cap:            cap_count += 1
@@ -69,81 +72,76 @@ if cap_count>=1 and small_count>=1 and number_count>=1 and special_count>=1:
 else:
     print("Weak Password ❌")
 ```
-- ✅ Control flow: loops, conditionals, functions
-- ✅ String operations & built-ins
-- ✅ Jupyter Notebook environment
+
+![Python Password Checker](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/python_password_checker.jpg)
 
 ---
 
-### 📊 Microsoft Excel (Advanced)
-- ✅ **Lookup Functions:** VLOOKUP, XLOOKUP, HLOOKUP
-- ✅ **Logical Functions:** IF, AND, OR, NOT
-- ✅ **Statistical:** SUMIF, AVERAGEIF, COUNTIF, SUMIFS, AVERAGEIFS, COUNTIFS
-- ✅ **Text Functions:** PROPER, TRIM, LOWER, LEFT, FIND, TEXTJOIN, TEXT (date formatting)
-- ✅ **Pivot Tables & Charts**
-- ✅ **Business Dashboards** — built Sales Performance Reports (₹22,45,470 total sales | 2,372 units | 120 orders | 6 cities | 12 sales reps)
-- ✅ Conditional Formatting, Data Cleaning workflows
-- ✅ E-commerce & Retail Case Studies
+### 🗄️ 2. Student Database Analysis — SQL
+
+> **Tools:** MySQL Workbench · `sql_training` database · `students` table
+
+Built and queried a student database with 85+ queries covering complex filtering, aggregation, and string manipulation.
+
+**Skills used:** `SELECT`, `WHERE`, `AND/OR/NOT`, `LIKE`, `BETWEEN`, `IN`, `COUNT`, `SUM`, `AVG`, `GROUP BY`, `ORDER BY`, Stored Procedures, Indexes (BTREE)
+
+![SQL Students Query](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/sql_students_query.jpg)
 
 ---
 
-### 📈 Power BI
-- ✅ **Power Query Editor** — data transformation, column profiling, Applied Steps
-- ✅ **Data Modeling** — Star Schema: FactSales + DimDate, DimCustomer, DimProduct, DimStore, DimSalesperson
-- ✅ **DAX** — AVERAGEX, SUMX, calculated columns (PRIORITY_SALES, CALCULATED_UNIT_PRICE), measures
-- ✅ **Visualizations:** Bar, Line, Pie, Donut, Funnel, Waterfall charts; KPI Cards; Slicers
-- ✅ Databricks integration (catalog & schema setup)
+### 🍔 3. Food Delivery Orders Analysis — SQL
 
----
+> **Tools:** MySQL Workbench · `food_delivery_dc` database · `orders` table
 
-## 🚀 Projects
-
-### 1. 🏫 Student Database Analysis (SQL)
-> **Tools:** MySQL | **Dataset:** `sql_training.students`
-
-Built and queried a student database with 85+ queries covering filtering, aggregation, and string manipulation. Practiced complex WHERE clauses combining multiple conditions on course enrollment and attendance data.
-
----
-
-### 2. 🍔 Food Delivery Orders Analysis (SQL)
-> **Tools:** MySQL | **Dataset:** `food_delivery_dc.orders`
-
-Analyzed food delivery data using LIKE patterns, BETWEEN ranges, and IN operators to extract insights on customer behavior, city-wise orders, and restaurant performance.
+Analyzed food delivery data to extract insights on customer behavior, city-wise orders, and restaurant performance.
 
 **Key columns:** `order_id`, `customer_name`, `city`, `restaurant`, `food_category`, `order_value`, `delivery_fee`, `delivery_time_min`, `restaurant_rating`, `payment_method`
 
+![SQL Food Delivery](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/sql_food_delivery.jpg)
+
 ---
 
-### 3. 🏨 Hotel Booking EER Schema (SQL Data Modeling)
+### 🏨 4. Hotel Booking EER Schema — SQL Data Modeling
+
 > **Tools:** MySQL Workbench (EER Diagram Designer)
 
-Designed a complete relational database schema for a hotel booking system:
-- **Tables:** `stays`, `bookings`, `guests`, `rooms`, `hotels`, `staff`, `room_types`
-- Defined primary keys, foreign keys, and relationships between all 7 entities
+Designed a complete relational database schema for a hotel booking system with 7 related tables.
+
+**Tables:** `stays` · `bookings` · `guests` · `rooms` · `hotels` · `staff` · `room_types`
+
+![SQL EER Diagram](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/sql_eer_diagram.png)
 
 ---
 
-### 4. ✈️ Flight Booking Analytics (SQL)
-> **Tools:** MySQL | **Dataset:** `flights`
+### 📋 5. Excel — Logical Functions & Business Analysis
 
-Performed exploratory data analysis on flight booking data using aggregations, filtering, and sorting.
-
----
-
-### 5. 🛒 Retail Data Cleaning & Dashboard (Excel)
 > **Tools:** Microsoft Excel
 
-Applied data cleaning techniques (PROPER, TRIM, text normalization) on raw retail data, then built a business report dashboard:
-- **Total Sales:** ₹27,19,070
-- Avg Order Value, Highest/Lowest order tracking
-- Pivot tables with dynamic charts
+Applied `IF`, `AND`, `OR`, `NOT` logic to classify products by revenue tier, premium status, and offer eligibility across an e-commerce product dataset.
+
+**Functions:** `IF` · `AND` · `OR` · `NOT` · `SUMIF` · `AVERAGEIF` · `COUNTIF` · `SUMIFS` · `AVERAGEIFS` · `COUNTIFS`
+
+![Excel Logical Functions](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/excel_logical_functions.jpg)
 
 ---
 
-### 6. 💼 Sales Performance Dashboard (Excel)
+### 🔍 6. Excel — XLOOKUP & Advanced Lookups
+
 > **Tools:** Microsoft Excel
 
-Built an end-to-end sales analytics dashboard:
+Implemented VLOOKUP, XLOOKUP, and HLOOKUP for dynamic data retrieval across multiple sheets with dropdown-driven cross-sheet lookups.
+
+**Functions:** `VLOOKUP` · `XLOOKUP` · `HLOOKUP` · `PROPER` · `TRIM` · `LOWER` · `LEFT` · `FIND` · `TEXTJOIN` · `TEXT`
+
+![Excel XLOOKUP](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/excel_xlookup.png)
+
+---
+
+### 💼 7. Sales Performance Dashboard — Excel
+
+> **Tools:** Microsoft Excel · Pivot Tables · Charts
+
+Built an end-to-end sales analytics dashboard from raw retail data.
 
 | Metric | Value |
 |--------|-------|
@@ -153,31 +151,50 @@ Built an end-to-end sales analytics dashboard:
 | 🏙️ Cities Covered | 6 |
 | 👥 Sales Reps | 12 |
 
----
-
-### 7. 🛍️ Superstore Sales Analysis (Power BI)
-> **Tools:** Power BI | **Dataset:** Superstore (2014–2017)
-
-Multi-year trend analysis dashboard:
-- **Categories:** Technology (36.4%), Office Supplies (32.3%), Furniture (31.3%)
-- **Total Sales:** $2.30M across 4 years
-- Region-wise, category-wise bar & pie charts, year slicers
+![Excel Sales Dashboard](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/excel_sales_dashboard.jpg)
 
 ---
 
-### 8. 🏏 IPL 2025 Analysis Dashboard (Power BI)
-> **Tools:** Power BI | **Dataset:** IPL 2025
+### 🛍️ 8. Superstore Sales Analysis — Power BI
 
-Interactive cricket analytics dashboard:
-- **74 matches** | **10 teams** | 🏆 **RCB** title winner
-- Match outcomes, team performance, run rate visuals
+> **Tools:** Power BI · Power Query · DAX
+
+Multi-year trend analysis (2014–2017) with region-wise and category-wise breakdowns.
+
+| Category | Sales Share |
+|----------|------------|
+| Technology | 36.4% — $836.15K |
+| Furniture | 31.3% — $719.05K |
+| Office Supplies | 32.3% — $742K |
+| **Total** | **$2.30M** |
+
+![Power BI Superstore](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/powerbi_superstore.png)
+
+![Power BI Pie Charts](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/powerbi_pie_charts.png)
 
 ---
 
-### 9. 🛒 E-Commerce Analytics Dashboard (Power BI)
-> **Tools:** Power BI | **Data Model:** Star Schema
+### 🏏 9. IPL 2025 Analysis Dashboard — Power BI
 
-Enterprise-grade BI dashboard with full star schema modeling:
+> **Tools:** Power BI · DAX measures · Slicers
+
+Interactive cricket analytics dashboard covering the full IPL 2025 season.
+
+- 🏟️ **74 matches** played
+- 🏏 **10 teams** participated  
+- 🏆 **RCB** — Title Winner
+
+![Power BI IPL Dashboard](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/powerbi_ipl.png)
+
+---
+
+### 🛒 10. E-Commerce Analytics Dashboard — Power BI
+
+> **Tools:** Power BI · Star Schema · DAX · Power Query
+
+Enterprise-grade multi-page BI dashboard built on a full star schema data model.
+
+**Data Model:** `FactSales` + `DimDate` · `DimCustomer` · `DimProduct` · `DimStore` · `DimSalesperson`
 
 | KPI | Value |
 |-----|-------|
@@ -185,15 +202,15 @@ Enterprise-grade BI dashboard with full star schema modeling:
 | 📈 Total Profit | 26.33M |
 | 📊 Avg Net Sales | 23.93K |
 
-- Multi-page report: Customer, Orders, Order Items, Product pages
-- DAX columns: `PRIORITY_SALES` (HIGH/NORMAL), `CALCULATED_UNIT_PRICE`
+**DAX Measures:** `PRIORITY_SALES` (HIGH/NORMAL classification) · `CALCULATED_UNIT_PRICE` · `AVERAGEX` · `SUMX`
 
----
+![Power BI E-Commerce Dashboard](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/powerbi_ecommerce.png)
 
-### 10. 🔐 Password Strength Checker (Python)
-> **Tools:** Python 3, Jupyter Notebook
+![Power BI Star Schema](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/powerbi_star_schema.png)
 
-Rule-based password validator checking minimum 8 characters, uppercase, lowercase, digit, and special character requirements.
+![Power BI DAX Columns](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/powerbi_dax_columns.png)
+
+![Power BI Bar Chart](https://raw.githubusercontent.com/Abhiwagge/abhiwagge/main/screenshots/powerbi_bar_chart.png)
 
 ---
 
@@ -203,21 +220,6 @@ Rule-based password validator checking minimum 8 characters, uppercase, lowercas
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abhiwagge&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abhiwagge&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 🏅 Skills Badges
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=Databricks&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
 
 </div>
 
