@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Abhishek Wagge 👋
 
-<!--
-**Abhiwagge/abhiwagge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst / Data Engineer** - B.Com (2025) with two
+data internships, building dashboards and SQL analysis that people actually
+use.
 
-Here are some ideas to get you started:
+## 🎯 Career objective
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Data Analyst / Data Engineer roles where SQL, Python and Power BI turn raw
+transaction data into decisions - reporting, dashboards and analysis.
+
+## 🧰 Technical skills
+
+**Advanced Excel** | **Automation** | **Batch Processing** | **Business Analysis** | **Business Insights** | **CSV** | **Communication** | **Customer Segmentation** | **DAX** | **Dashboarding** | **Data Cleaning** | **Data Ingestion** | **Data Modelling** | **Data Pipeline**
+
+## 🛠 Tools & technologies
+
+SQL, MySQL, PostgreSQL, Python, Pandas, NumPy, Matplotlib, Seaborn, Excel, Power BI, Power Query, Git, GitHub, Jupyter Notebook, VS Code
+
+## 📊 Featured projects
+
+- **[Pizza Sales SQL Analysis](https://github.com/abhiwagge/pizza-hut-sql-project-)** - Data Analyst | `SQL (CTEs, Window Functions, Subqueries), MySQL`
+- **[Blinkit Sales Dashboard](https://github.com/abhiwagge/Blinkit-Sales-Dashboard-Power-BI-Project)** - Data Analyst | `Power BI, DAX, Power Query, Excel`
+- **[Flipkart E-Commerce Product Analysis](https://github.com/abhiwagge/Flipkart-E-Commerce-Product-Analysis-Using-Python)** - Data Analyst | `Python, Pandas, NumPy, Matplotlib`
+- **[Diwali Sales & Customer Segmentation](https://github.com/abhiwagge/Diwali_Sales_Analyst_project)** - Data Analyst | `Python, Pandas, Seaborn, Matplotlib`
+- **[Hotel Reservation Operations Analytics](https://github.com/abhiwagge/hotel-reservation-operations-analytics)** - Data Analyst | `MySQL, Excel, Data Quality & Validation`
+
+## 📈 GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=abhiwagge&show_icons=true&hide_border=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhiwagge&layout=compact&hide_border=true)
+
+## 📫 Contact
+
+- Email: abhishekwagge6363@gmail.com
+- Location: Hyderabad, Telangana, India
+- LinkedIn: https://linkedin.com/in/abhishekwagge
+- Portfolio: https://www.abhiwagge.com/
+
+> This README is generated from the Master Resume by the local Job Agent.
+> Every project listed above comes from the resume itself.
