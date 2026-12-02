@@ -239,3 +239,26 @@ Enterprise-grade multi-page BI dashboard built on a full star schema data model.
 <div align="center">
   <i>⚡ "Data is the new oil — I'm here to refine it." ⚡</i>
 </div>
+
+## Datasets
+
+The work behind the profile, in one line each:
+
+| Dataset | Shape | What it answers |
+|---|---|---|
+| StayPoint Hospitality | 25 hotels, 350 guests, 600 rooms, 2,800 bookings, 3,200 stays | Where do reservations come from, how often do they turn into stays, and which lever reduces the failure rate |
+| Amazon Sales 2025 | 12,000 orders | Revenue by category and city, the real cost of discounting, and the return rate that varies by category |
+| Diwali Sales | 11,252 transactions | Revenue by gender, age group, occupation, product category and state |
+| Flipkart Products | Product catalogue with price, rating and category | Price against rating, and what the category mix actually looks like |
+| IPL 2025 | Batting, bowling, match-level and team tables | Who carried the tournament, and which toss decisions actually won matches |
+| Superstore | Orders with region, category, quantity, discount and profit | Which segments carry margin, and where funnel and waterfall reporting changes the decision |
+
+Every dataset was cleaned and checked before a single number was quoted,
+and every headline figure is reproduced by a script that ships with the
+project.
+
+## Live dashboard
+
+The charts from all of it, in one place:
+
+https://woxkrfw23y80k.space.mcode.io
