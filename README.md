@@ -23,7 +23,7 @@ Analyzed a 12,000-order export, from data cleaning through a refreshable Excel d
 A collection of Power BI reports covering e-commerce, regional sales, Superstore, and IPL analytics. Reports include documented model schemas, report pages, and visual details; the e-commerce model includes source CSVs for rebuilding.
 
 ### Sales MIS Dashboard — Excel
-[Dashboard screenshot](https://github.com/Abhiwagge/abhiwagge/blob/main/screenshots/excel_sales_dashboard.jpg)
+![Sales MIS dashboard preview](screenshots/excel_sales_dashboard.jpg)
 
 Built a PivotTable-and-chart dashboard covering 120 orders, 2,372 units, six cities, and INR 2,245,470 in sales.
 
