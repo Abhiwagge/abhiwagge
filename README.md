@@ -7,6 +7,11 @@ I work through the full analysis cycle: validate data, model it, answer business
 
 ## Featured projects
 
+### Banking Risk & Compliance Analytics — Python, MySQL, Excel, Power BI
+[Repository](https://github.com/Abhiwagge/banking-risk-compliance-analytics)
+
+Built a reproducible synthetic-data pipeline that generates 10,000 base transactions and cleans them to 9,900 after handling known quality issues. Produces illustrative risk indicators and an Excel KPI workbook; includes MySQL schema and analysis queries, a self-contained dashboard preview, and Power BI-ready Power Query, DAX, model, and report-layout assets.
+
 ### Hotel Reservation Operations Analytics — MySQL
 [Repository](https://github.com/Abhiwagge/hotel-reservation-operations-analytics)
 
